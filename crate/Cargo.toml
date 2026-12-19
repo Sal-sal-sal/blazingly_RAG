@@ -1,0 +1,11 @@
+[package]
+name = "ragcore"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pyo3 = "0.30.1"
+
+[lib]
+name = "_rust"
+crate-type = ["cdylib"]
